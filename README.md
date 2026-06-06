@@ -21,10 +21,6 @@ ACADEMICIA helps educational institutions transform traditional workflows into i
 * Reduces Manual Work
 * Easy Deployment & Support
 
-## 🔄 Process
-
-Consultation → Setup → Deployment → Training → Support
-
 ## 📞 Demo
 
 Request a free institutional demo to explore how Academicia can digitally transform your campus operations.
